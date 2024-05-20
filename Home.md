@@ -8,4 +8,4 @@
 ## 2. release.v2
 [release.v2 우선순위 구현 기능 고민](https://github.com/zeze1004/wedding-jira-backend/wiki/release.v2-%EA%B8%B0%EB%8A%A5-%EA%B3%A0%EB%AF%BC)
 
-[신규 도메인이 커플 도메인 구성 스케치](https://github.com/zeze1004/wedding-jira-backend/wiki/%EC%BB%A4%ED%94%8C-%EB%8F%84%EB%A9%94%EC%9D%B8-%EA%B3%A0%EB%AF%BC)
+[신규 도메인이 커플 도메인 구성 스케치 & 기능정의서](https://github.com/zeze1004/wedding-jira-backend/wiki/%EC%BB%A4%ED%94%8C-%EB%8F%84%EB%A9%94%EC%9D%B8-%EA%B3%A0%EB%AF%BC)
